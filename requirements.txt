@@ -1,0 +1,4 @@
+CoolProp==8.1.0
+plotly==6.9.0
+streamlit==1.68.0
+
